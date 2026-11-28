@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz de Basquete</title>
+    <link rel="icon" type="image/jpg" href="img/basquete.jpg">
+</head>
+<body>
+
+<script>
+
+let perguntas = [
+    {
+        pergunta: "Quem inventou o basquete em 1891?\nA) James Naismith\nB) Luther Gulick\nC) George Mikan",
+        resposta: "A"
+    },
+    {
+        pergunta: "Quantos jogadores de cada equipe ficam em quadra ao mesmo tempo?\nA) 4\nB) 5\nC) 6",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual é a altura oficial da cesta em relação ao chão?\nA) 2,85 metros\nB) 3,05 metros\nC) 3,20 metros",
+        resposta: "B"
+    },
+    {
+        pergunta: "Quantos pontos vale um arremesso dentro da linha de três pontos?\nA) 1 ponto\nB) 2 pontos\nC) 3 pontos",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual foi o país com mais medalhas de ouro no basquete olímpico?\nA) Estados Unidos\nB) União Soviética\nC) Brasil",
+        resposta: "A"
+    },
+    {
+        pergunta: "Qual é a duração de cada quarto em uma partida da NBA?\nA) 10 minutos\nB) 12 minutos\nC) 15 minutos",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual é a duração de cada quarto nas regras da FIBA?\nA) 10 minutos\nB) 12 minutos\nC) 8 minutos",
+        resposta: "A"
+    },
+    {
+        pergunta: "Quantos segundos uma equipe tem para arremessar na NBA?\nA) 24 segundos\nB) 14 segundos\nC) 30 segundos",
+        resposta: "A"
+    },
+    {
+        pergunta: "O que significa a infração de andada?\nA) Bater a bola com as duas mãos\nB) Mover os pés de forma ilegal sem quicar a bola\nC) Ficar no garrafão por mais de 5 segundos",
+        resposta: "B"
+    },
+    {
+        pergunta: "O que acontece quando um jogador para de quicar a bola e começa novamente?\nA) Lance livre\nB) Drible duplo\nC) Interferência na cesta",
+        resposta: "B"
+    },
+    {
+        pergunta: "Com quantas faltas um jogador é excluído de uma partida da NBA?\nA) 5 faltas\nB) 6 faltas\nC) 7 faltas",
+        resposta: "B"
+    },
+    {
+        pergunta: "Com quantas faltas um jogador é excluído nas regras da FIBA?\nA) 5 faltas\nB) 6 faltas\nC) 4 faltas",
+        resposta: "A"
+    },
+    {
+        pergunta: "Qual franquia da NBA conquistou mais títulos na história?\nA) Los Angeles Lakers\nB) Boston Celtics\nC) Chicago Bulls",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual jogador ficou conhecido como The Big Diesel?\nA) Kobe Bryant\nB) Shaquille O'Neal\nC) Scottie Pippen",
+        resposta: "B"
+    },
+    {
+        pergunta: "Em qual cidade o basquete foi criado?\nA) Springfield, Massachusetts\nB) Chicago, Illinois\nC) Nova York",
+        resposta: "A"
+    },
+    {
+        pergunta: "Qual é o nome do arremesso em que o jogador pula e lança a bola no alto do salto?\nA) Bandeja\nB) Jump shot\nC) Gancho",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual posição costuma organizar as jogadas do time?\nA) Pivô\nB) Armador\nC) Ala-pivô",
+        resposta: "B"
+    },
+    {
+        pergunta: "O que é um triple-double?\nA) Fazer 3 cestas de três seguidas\nB) Conseguir dois dígitos em três estatísticas diferentes no mesmo jogo\nC) Marcar 30 pontos em uma partida",
+        resposta: "B"
+    },
+    {
+        pergunta: "O que é um toco no basquete?\nA) Roubar a bola no drible\nB) Bloquear um arremesso do adversário\nC) Interceptar um passe na lateral",
+        resposta: "B"
+    },
+    {
+        pergunta: "Em qual ano o basquete estreou nas Olimpíadas como esporte oficial?\nA) 1928\nB) 1936\nC) 1948",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual seleção masculina ganhou os dois primeiros títulos mundiais da FIBA, em 1950 e 1954?\nA) Estados Unidos\nB) Argentina\nC) Brasil",
+        resposta: "C"
+    },
+    {
+        pergunta: "Em que ano o Brasil conquistou seu primeiro título mundial masculino de basquete?\nA) 1959\nB) 1963\nC) 1970",
+        resposta: "A"
+    },
+    {
+        pergunta: "Qual jogadora brasileira é conhecida como Magic Paula?\nA) Janeth Arcain\nB) Maria Paula Gonçalves da Silva\nC) Hortência Marcari",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual jogadora brasileira ficou conhecida como Rainha?\nA) Hortência Marcari\nB) Marta Sobral\nC) Alessandra Santos",
+        resposta: "A"
+    },
+    {
+        pergunta: "Qual equipe ficou famosa nas Olimpíadas de Barcelona em 1992 como Dream Team?\nA) Seleção de jogadores universitários\nB) Seleção com estrelas da NBA\nC) Seleção da NCAA",
+        resposta: "B"
+    },
+    {
+        pergunta: "Quem foi o jogador que ficou reconhecido como com melhor handle da história?\nA) Kyrie Irving\nB) Stephen Curry\nC) James Harden",
+        resposta: "A"
+    },
+    {
+        pergunta: "Quanto tempo dura uma prorrogação na NBA?\nA) 3 minutos\nB) 5 minutos\nC) 10 minutos",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual jogador tem o recorde de mais pontos somando temporada regular e playoffs da NBA?\nA) Kareem Abdul-Jabbar\nB) LeBron James\nC) Karl Malone",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual é o nome do arremesso famoso de Kareem Abdul-Jabbar?\nA) Fadeaway\nB) Skyhook\nC) Eurostep",
+        resposta: "B"
+    },
+    {
+        pergunta: "Quem foi o jogador mais alto da história do basquete?\nA) Gheorghe Mureșan\nB) Victor Wembanyama\nC) Oscar Robertson",
+        resposta: "A"
+    },
+    {
+        pergunta: "O que é uma enterrada no basquete?\nA) Arremessar de longe\nB) Colocar a bola diretamente na cesta de cima para baixo\nC) Passar a bola por trás das costas",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual é o nome do movimento em que o jogador dá dois passos para lados diferentes para passar pelo marcador?\nA) Pick and roll\nB) Eurostep\nC) Box out",
+        resposta: "B"
+    },
+    {
+        pergunta: "O que é um pick and roll?\nA) Uma jogada de defesa por zona\nB) Um bloqueio seguido de uma corrida em direção à cesta\nC) Uma cobrança de lateral",
+        resposta: "B"
+    },
+    {
+        pergunta: "O que significa box out?\nA) Sair de quadra para pedir tempo\nB) Ficar entre o adversário e a cesta para pegar o rebote\nC) Pedir falta técnica",
+        resposta: "B"
+    },
+    {
+        pergunta: "Qual é o nome do troféu dado ao campeão das Finais da NBA?\nA) Troféu Larry O'Brien\nB) Troféu Bill Russell\nC) Troféu Maurice Podoloff",
+        resposta: "A"
+    },
+    {
+        pergunta: "Qual jogador do Lakers usou os números 8 e 24 e ficou conhecido como Black Mamba?\nA) Magic Johnson\nB) Kobe Bryant\nC) Shaquille O'Neal",
+        resposta: "B"
+    },
+    {
+        pergunta: "Quem foi que recebeu o apelido 'Mão santa'?\nA) Steph Curry\nB) LeBron james\nC) Oscar Schmidt",
+        resposta: "C"
+    },
+    {
+        pergunta: "Quanto tempo dura uma partida oficial de basquete 3x3 da FIBA?\nA) 10 minutos ou até uma equipe fazer 21 pontos\nB) 12 minutos\nC) 20 minutos",
+        resposta: "A"
+    },
+    {
+        pergunta: "O que caracteriza uma falta técnica?\nA) Contato físico durante um arremesso\nB) Comportamento antidesportivo ou reclamação excessiva\nC) Pisar na linha lateral com a bola",
+        resposta: "B"
+    }
+];
+
+function iniciarQuiz() {
+
+    let pontos = 0;
+
+    alert("Bem-vindo ao Quiz de Basquete!\nResponda usando A, B ou C.");
+
+    for (let i = 0; i < perguntas.length; i++) {
+
+        let resposta = prompt(perguntas[i].pergunta);
+
+        if (resposta == null) {
+            alert("Você cancelou o quiz!");
+            return;
+        }
+
+        resposta = resposta.trim().toUpperCase();
+
+        if (resposta != "A" && resposta != "B" && resposta != "C") {
+            alert("Resposta inválida! Digite A, B ou C.");
+            i--;
+            continue;
+        }
+
+        if (resposta == perguntas[i].resposta) {
+            pontos++;
+            alert("Acertou.");
+        } else {
+            alert("Errou. A resposta certa era " + perguntas[i].resposta);
+        }
+    }
+
+    alert("Quiz finalizado!\nVocê acertou " + pontos + " de " + perguntas.length + " perguntas.");
+
+}
+
+iniciarQuiz();
+
+</script>
+
+</body>
+</html>
